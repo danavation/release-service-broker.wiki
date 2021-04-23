@@ -1,10 +1,10 @@
-### intro
+### Intro
 A brokers network distributes messages including tasks and status.
 
-### release
+### Release
 branch: service-broker
 
-### setup
+### Setup
 - download binary for your os
 - download default config.toml to binary path
 - execute binary with option "-h" for cli manual, eg: ```./service-broker -h```
